@@ -3,6 +3,7 @@
     "dockerComposeFile": "../docker-compose.yml",
     "service": "uci-power-dev",
     "workspaceFolder": "/workspace",
+    "remoteUser": "root",
     "customizations": {
         "vscode": {
             "extensions": [
@@ -16,5 +17,6 @@
             }
         }
     },
-    "postCreateCommand": "/workspace?.venv/bin/python -m ipykernel install --user --name uci-power-dev --display-name \"Python (uci-power-dev)\""
+    "postCreateCommand": "/opt/venv/bin/python -m ipykernel install --user --name uci-power-dev --display-name \"Python (uci-power-dev)\"",
+    "userEnvProbe": "none"
 }
