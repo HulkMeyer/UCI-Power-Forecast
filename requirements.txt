@@ -1,0 +1,14 @@
+jupyter
+ipykernel
+notebook
+jupyterlab
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+plotly
+pyarrow
+prophet
+xgboost
