@@ -1,0 +1,13 @@
+services:
+  uci-power-dev:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: uci-power-dev
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    ports:
+      - "8888:8888"
+    tty: true
+    stdin_open: true

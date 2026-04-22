@@ -1,0 +1,20 @@
+{
+    "name": "UCI Power Forecast Dev",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "uci-power-dev",
+    "workspaceFolder": "/workspace",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter",
+                "ms-vscode-remote.remote-containers"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "/workspace/.venv/bin/python",
+                "jupyter.jupyterServerType": "local"
+            }
+        }
+    }
+    "postCreateCommand": "/workspace?.venv/bin/python -m ipykernel install --user --name uci-power-dev --display-name \"Python (uci-power-dev)\""
+}
